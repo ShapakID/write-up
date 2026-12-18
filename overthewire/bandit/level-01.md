@@ -13,9 +13,7 @@ Catatan :
 - jika kita menggunakan command "cat -" seperti level 0, itu tidak berhasil karena "cat -" memiliki fungsi untuk membaca dari keyboard, jadi dia akan menunggu kita untuk mengetik.
 - "./" memiliki arti "folder saat ini".  Jadi, "./-" memiliki arti yang jelas. Yaitu , file bernama "-" yang ada di folder ini. Ini membuat cat paham untuk membaca file yang mana.
 
-## Hasil
-
-Password ditemukan
+3. Password ditemukan
 
 ## Yang kupelajari
 
