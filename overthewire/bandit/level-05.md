@@ -9,18 +9,48 @@ Password untuk level berikutnya disimpan di file di suatu tempat di dalam folder
 
 ## Langkah
 
-1. kita cek directory / file yang ada di home directory sekarang dengan memakai ls dan ditemukan folder inhere dan masuk ke directory tersebut dengan command `cd inhere`
+1. kita cek directory / file yang ada di home directory sekarang dengan memakai ls dan ditemukan folder inhere dan masuk ke directory tersebut dengan command
+
+   ```bash
+   ls
+   cd inhere
+   ```
+
 2. kita lakukan ls kembali di directory inhere. dan ditemukan banyak sekali folder maybehereXX , tidak mungkin kita baca semua satu persatu. maka kita lakukan command find dengan filter size yaitu 1033c
-`find ./* -size 1033c`
-3. terdapat satu file yang cocok. yaitu ./maybehere07/.file2. lalu kita cek file ./maybehere07/.file2 dengan command `file ./maybehere07/.file2` apakah cek nya bisa dibaca oleh manusia. dan file tersebut berua ASCII text, dan yang pasti bisa di baca manusia.
-4. kita cek permissions file ./maybehere07/.file2 , dengan `ls -l ./maybehere07/.file2` dan terlihat
-`-rw-r----- 1 root bandit5 1033 Oct 25 13:37 ./maybehere07/.file2`
+
+   ```bash
+   ls
+   find ./* -size 1033c
+   ```
+
+3. terdapat satu file yang cocok. yaitu ./maybehere07/.file2. lalu kita cek file ./maybehere07/.file2 dengan command apakah cek nya bisa dibaca oleh manusia. dan file tersebut berua ASCII text, dan yang pasti bisa di baca manusia.
+
+   ```bash
+   file ./maybehere07/.file2
+   ```
+
+4. kita cek permissions file ./maybehere07/.file2 , dengan dan terlihat
+
+   ```bash
+   ls -l ./maybehere07/.file2
+   ```
+
+   ```text
+   -rw-r----- 1 root bandit5 1033 Oct 25 13:37 ./maybehere07/.file2
+   ```
+
 file nya hanya bisa di read dan write oleh pemiliknya (root), dan hanya bisa di read oleh grup bandit5.
 dan clue dari soal sudah terverifikasi semua.
 - bisa dibaca manusia
 - berukuran 1033 bytes
 - file non executeable
-5. lakukan `cat ./maybehere07/.file2`
+
+5. lakukan
+
+   ```bash
+   cat ./maybehere07/.file2
+   ```
+
 6. password ditemukan
 
 ## Yang kupelajari
