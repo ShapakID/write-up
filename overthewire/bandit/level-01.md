@@ -7,7 +7,16 @@ Temukan password di file bernama "-" di home directory level 1
 ## Langkah
 
 1. Gunakan command ls untuk mencari file "-" yang dimaksud soal.
-2. Setelah mengetahui bahwa file "-" berada di home directory, kita gunakan command cat untuk membaca file "-" dengan cara : `cat ./-`
+
+   ```bash
+   ls
+   ```
+
+2. Setelah mengetahui bahwa file "-" berada di home directory, kita gunakan command cat untuk membaca file "-" dengan cara :
+
+   ```bash
+   cat ./-
+   ```
 
 Catatan :
 - jika kita menggunakan command "cat -" seperti level 0, itu tidak berhasil karena "cat -" memiliki fungsi untuk membaca dari keyboard, jadi dia akan menunggu kita untuk mengetik.
