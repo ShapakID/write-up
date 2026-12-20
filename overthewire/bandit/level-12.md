@@ -23,7 +23,7 @@ Password untuk level berikutnya disimpan di file `data.txt`, yang merupakan hexd
    Jika kita telusuri di google. magic byte 1f8b merupakan file gzip. Berarti file ini sebelumnya merupakan file gzip.
    ~ Thanks Google 🙏
 
-   ![Screenshot hasil penelusuran Google tentang magic byte 1F 8B](level-12-magic-byte.png)
+   ![Screenshot hasil penelusuran Google tentang magic byte 1F 8B](images/level-12-magic-byte.png)
 
 3. Kita lakukan beberapa langkah , kita buat directory sementara, masuk ke sana, dan copy file data.txt ke dalam directory sementara yang kita buat . Full command seperti ini :
 
