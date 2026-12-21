@@ -22,3 +22,4 @@ Writeup Bandit-ku selama belajar Linux dari nol.
 - [Level 17](level-17.md)
 - [Level 18](level-18.md)
 - [Level 19](level-19.md)
+- [Level 20](level-20.md)
