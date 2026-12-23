@@ -1,8 +1,5 @@
 # Redlimit CTF Lab
 
-Writeup challenge Redlimit-ku selama belajar.
+Writeup challenge Redlimit-ku selama belajar, dipisah per kategori.
 
-- [AgentSmith](agentsmith.md)
-- [Magic Bytes](magic-bytes.md)
-- [BrokenHeader](broken-header.md)
-- [HidMet](hidmet.md)
+- [Digital Forensic](digital-forensic/README.md)
