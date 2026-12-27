@@ -1,3 +1,3 @@
 # Web
 
-- [Etalase](etalase.md)
+- [Etalase](Etalase.md)
